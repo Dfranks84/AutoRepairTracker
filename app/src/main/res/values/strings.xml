@@ -1,0 +1,52 @@
+<resources>
+    <string name="txtPending">Pending • 2 jobs</string>
+    <string name="txtPendingExample">2015 Jeep Cherokee • IPC issue</string>
+    <string name="txtProgress">In Progress • 1 job</string>
+    <string name="txtProgressExample">2009 Honda CR-V • Heater diagnosis</string>
+    <string name="txtCompleted">Completed • 3 jobs</string>
+    <string name="txtCompletedExample">2010 Ford Fusion • Electrical repair</string>
+    <string name="btnViewRepairList">View Repair List</string>
+    <string name="btnAddRepair">Add Repair</string>
+    <string name="brand_image">Automotive repair icon</string>
+    <string name="app_name">Auto Repair Tracker</string>
+    <string name="activity_main_title">Repair Dashboard</string>
+    <string name="activity_main_footer">Dashboard  •  Repair List  •  Add</string>
+    <string name="txtSearch">Search / Filter</string>
+    <string name="edtSearch_hint">Search by vehicle or job status</string>
+    <string name="txtJeep">2015 Jeep Cherokee</string>
+    <string name="txtJeepStatus">Pending • Instrument cluster</string>
+    <string name="txtHonda">2009 Honda CR-V</string>
+    <string name="txtHondaStatus">In Progress • Heater concern</string>
+    <string name="txtFord">2010 Ford Fusion</string>
+    <string name="txtFordStatus">Completed • Electrical diagnosis</string>
+    <string name="activity_repair_list_title">Repair List</string>
+    <string name="activity_repair_list_footer">Dashboard  •  Repair List  •  Add</string>
+    <string name="txtVehicle">Vehicle</string>
+    <string name="edtYear_hint">Year</string>
+    <string name="edtMake_hint">Make</string>
+    <string name="edtModel_hint">Model</string>
+    <string name="edtMileage_hint">Mileage</string>
+    <string name="txtDtc">Diagnostic Trouble Codes</string>
+    <string name="edtDtc_hint">Enter code(s), if applicable</string>
+    <string name="txtFindings">Diagnostic Findings</string>
+    <string name="edtFindings_hint">Record testing and observations</string>
+    <string name="txtNotes">Repair Notes</string>
+    <string name="edtNotes_hint">Work performed / next steps</string>
+    <string name="txtStatus">Job Status</string>
+    <string name="btnSaveRepair">Save Repair</string>
+    <string name="activity_add_repair_title">Add Repair</string>
+    <string name="activity_add_repair_footer">Back  •  Save</string>
+    <string name="txtVehicleValue">2015 Jeep Cherokee • 104,000 mi</string>
+    <string name="txtDtcValue">None</string>
+    <string name="txtFindingsValue">Instrument cluster does not illuminate</string>
+    <string name="txtNotesValue">Review module communication and power</string>
+    <string name="btnEditRepair">Edit Repair</string>
+    <string name="btnSaveStatus">Save Status</string>
+    <string name="activity_repair_details_title">Repair Details</string>
+    <string name="activity_repair_details_footer">Back to List  •  Edit</string>
+    <string-array name="job_statuses">
+        <item>Pending</item>
+        <item>In Progress</item>
+        <item>Completed</item>
+    </string-array>
+</resources>

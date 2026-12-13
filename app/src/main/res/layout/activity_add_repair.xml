@@ -1,0 +1,181 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F2F7FA">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="#20384F"
+        android:padding="16dp">
+        <ImageView
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:src="@drawable/ic_repair_car"
+            android:contentDescription="@string/brand_image"
+            android:id="@+id/imgBrand" />
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/app_name"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:id="@+id/txtAppName" />
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/activity_add_repair_title"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:textSize="24sp"
+            android:id="@+id/txtScreenTitle" />
+    </LinearLayout>
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/txtVehicle"
+                android:textColor="#20384F"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:id="@+id/txtVehicle" />
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/edtYear_hint"
+                android:inputType="number"
+                android:minHeight="48dp"
+                android:textColor="#20384F"
+                android:textColorHint="#526577"
+                android:id="@+id/edtYear" />
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/edtMake_hint"
+                android:inputType="textCapSentences"
+                android:minHeight="48dp"
+                android:textColor="#20384F"
+                android:textColorHint="#526577"
+                android:id="@+id/edtMake" />
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/edtModel_hint"
+                android:inputType="textCapSentences"
+                android:minHeight="48dp"
+                android:textColor="#20384F"
+                android:textColorHint="#526577"
+                android:id="@+id/edtModel" />
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/edtMileage_hint"
+                android:inputType="number"
+                android:minHeight="48dp"
+                android:textColor="#20384F"
+                android:textColorHint="#526577"
+                android:id="@+id/edtMileage" />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/txtDtc"
+                android:textColor="#20384F"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:id="@+id/txtDtc" />
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/edtDtc_hint"
+                android:inputType="textCapSentences"
+                android:minHeight="48dp"
+                android:textColor="#20384F"
+                android:textColorHint="#526577"
+                android:id="@+id/edtDtc" />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/txtFindings"
+                android:textColor="#20384F"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:id="@+id/txtFindings" />
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/edtFindings_hint"
+                android:inputType="textMultiLine"
+                android:minHeight="48dp"
+                android:textColor="#20384F"
+                android:textColorHint="#526577"
+                android:id="@+id/edtFindings" />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/txtNotes"
+                android:textColor="#20384F"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:id="@+id/txtNotes" />
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/edtNotes_hint"
+                android:inputType="textMultiLine"
+                android:minHeight="48dp"
+                android:textColor="#20384F"
+                android:textColorHint="#526577"
+                android:id="@+id/edtNotes" />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/txtStatus"
+                android:textColor="#20384F"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:id="@+id/txtStatus" />
+            <Spinner
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:entries="@array/job_statuses"
+                android:minHeight="48dp"
+                android:id="@+id/spnStatus" />
+            <Button
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/btnSaveRepair"
+                android:backgroundTint="#147D83"
+                android:textColor="#FFFFFF"
+                android:layout_marginTop="4dp"
+                android:textAllCaps="false"
+                android:minHeight="48dp"
+                android:id="@+id/btnSaveRepair" />
+        </LinearLayout>
+    </ScrollView>
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Back"
+        android:gravity="center"
+        android:padding="14dp"
+        android:background="#E2EDF2"
+        android:textColor="#20384F"
+        android:id="@+id/txtFooter"
+        android:clickable="true"
+        android:focusable="true"
+        android:minHeight="48dp" />
+</LinearLayout>
